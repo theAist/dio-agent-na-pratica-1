@@ -78,20 +78,27 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1084" height="493" alt="image" src="https://github.com/user-attachments/assets/3b2f244a-41e4-4faf-ac1f-feaac1ae7bbd" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="931" height="726" alt="image" src="https://github.com/user-attachments/assets/00806e44-b2ed-4650-9fb2-b0d9e0bf9514" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="919" height="479" alt="image" src="https://github.com/user-attachments/assets/205efd38-3685-45cb-83c0-3b98725ef301" />
 
-### Planejar
 
-_Cole o print do seu plano de estudos._
+### Planejar*
+
+<img width="988" height="843" alt="image" src="https://github.com/user-attachments/assets/f5850123-5f20-4cec-8fb6-36b867873e28" />
+<img width="958" height="623" alt="image" src="https://github.com/user-attachments/assets/afc9f3ed-9ee7-490b-9583-1415b062b599" />
+
+*Nota: mudei do modelo Hydrogen para o Hellium, pois este conseguiu ler o arquivo em PDF que baixei e coloquei na pasta do projeto.
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi uma experiência interessante, legal, de praticar um novo conceito para mim em uma área do meu interesse (IA). Isso me abriu a mente para várias possibilidades, tanto no uso do dia a dia quanto no profissional.
